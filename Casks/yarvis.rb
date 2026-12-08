@@ -1,6 +1,6 @@
 cask "yarvis" do
-  version "0.19.4"
-  sha256 "6a4b7352bd7ba06b79333d85c8fa2fadbd2d52b961e5c75b20bae805a73e8ee7"
+  version "1.0.0"
+  sha256 "f2e434771a14fbdc9f062a94b3aa33ab202d748398f33a71619a3460de18ffde"
 
   url "https://github.com/codingfragments/yarvis/releases/download/v#{version}/Yarvis_#{version}_aarch64.dmg"
   name "Yarvis"
