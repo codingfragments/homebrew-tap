@@ -1,7 +1,7 @@
 class CfDiary < Formula
   desc "Hyperlinked e-paper diary generator and local Studio web app"
   homepage "https://github.com/codingfragments/diary"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   depends_on "typst"
@@ -9,19 +9,19 @@ class CfDiary < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/codingfragments/diary/releases/download/v0.1.0/cf-diary-v0.1.0-macos-arm64.tar.gz"
-      sha256 "70751ba7dc48c9274bd9be9561bad0ed0b0e8f000cc99af5128cfe298ddcb47a"
+      url "https://github.com/codingfragments/diary/releases/download/v0.1.1/cf-diary-v0.1.1-macos-arm64.tar.gz"
+      sha256 "aedd282de92a7dba877818a08a59d6ff4021604671cb4d5141fb40ecfaae6fef"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/codingfragments/diary/releases/download/v0.1.0/cf-diary-v0.1.0-linux-arm64.tar.gz"
-      sha256 "cae4c77ef2a95c3b05987837eba206e207e27df86bdc4ee1610c55e59226a9a4"
+      url "https://github.com/codingfragments/diary/releases/download/v0.1.1/cf-diary-v0.1.1-linux-arm64.tar.gz"
+      sha256 "7a2fb3434269f00fe16a21cda8e1150d805c4abdcd5a1d38af252fac9b88069f"
     end
     on_intel do
-      url "https://github.com/codingfragments/diary/releases/download/v0.1.0/cf-diary-v0.1.0-linux-x64.tar.gz"
-      sha256 "355d9e59caa4f456c1a8d7026f2df8d25463abfb654302e0985820632d0bbff7"
+      url "https://github.com/codingfragments/diary/releases/download/v0.1.1/cf-diary-v0.1.1-linux-x64.tar.gz"
+      sha256 "300d7b468de3f4cca0b1fbaafb3f28be146fa8a6cb590c724224bf3dc297c436"
     end
   end
 
