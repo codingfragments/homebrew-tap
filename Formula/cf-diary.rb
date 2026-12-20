@@ -10,18 +10,18 @@ class CfDiary < Formula
   on_macos do
     on_arm do
       url "https://github.com/codingfragments/diary/releases/download/v0.2.1/cf-diary-v0.2.1-macos-arm64.tar.gz"
-      sha256 "98a04680193d6b9141cdf870448a861572772f3ea1f49bf39d46fb8f515a063e"
+      sha256 "9de402b37426a4376b666817367db5b8fec9b28087808bc401b55405d208541e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/codingfragments/diary/releases/download/v0.2.1/cf-diary-v0.2.1-linux-arm64.tar.gz"
-      sha256 "a7adb99fe94249665c954a0ea9982e140e121a31445014065d7814cd4d3e6d28"
+      sha256 "4aab72a753811d7dc0b8b68956e1512328419c974c1c75a7c7d592f24b447418"
     end
     on_intel do
       url "https://github.com/codingfragments/diary/releases/download/v0.2.1/cf-diary-v0.2.1-linux-x64.tar.gz"
-      sha256 "71f86db748b87538f9730b587f802f782b2a96bb0f388b230ebd35eb2ce59a89"
+      sha256 "f784579413f12c4ad6dcc9ff9e9a5649c7c5a57f3a10b26c690e7f0895c180d7"
     end
   end
 
