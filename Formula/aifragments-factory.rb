@@ -1,24 +1,24 @@
 class AifragmentsFactory < Formula
   desc "Sovereign, harness-agnostic agentic coding factory"
   homepage "https://github.com/codingfragments/aifragments-factory"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/codingfragments/aifragments-factory/releases/download/v0.1.0/aifragments-factory-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "4e1fe0187b065600410ba873320838845ffbf81feb37155e214873c56cb777fd"
+      url "https://github.com/codingfragments/aifragments-factory/releases/download/v0.2.0/aifragments-factory-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "717edb7c4f36961117f0f50e2342096b173037ab13dc311cd18e203502485b31"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/codingfragments/aifragments-factory/releases/download/v0.1.0/aifragments-factory-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "92f7716743b8274c2127353d0e683b41e4a01017a16e057bafab1eea40c51a14"
+      url "https://github.com/codingfragments/aifragments-factory/releases/download/v0.2.0/aifragments-factory-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7b582bd9882e1cda9b650cda0d3a9039e0ab25473207835188be5408cc9160b4"
     end
     on_intel do
-      url "https://github.com/codingfragments/aifragments-factory/releases/download/v0.1.0/aifragments-factory-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "95e6ccb2baf3c79ed4a28f43125631e89effab2a2d509e033231a86fa8a5b580"
+      url "https://github.com/codingfragments/aifragments-factory/releases/download/v0.2.0/aifragments-factory-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "64954a2e868abd71562883cd0533dc2200dc5a4bc0364f45949eada323221203"
     end
   end
 
